@@ -8,3 +8,4 @@ folium
 requests
 haversine
 joblib
+streamlit-folium
