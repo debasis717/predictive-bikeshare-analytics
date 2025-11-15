@@ -1,0 +1,1 @@
+["station_id", "latitude", "longitude", "hour_of_day", "day_of_week", "lag_1_period", "lag_2_period", "bikes_available"]
